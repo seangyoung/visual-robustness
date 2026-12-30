@@ -129,7 +129,7 @@ specific configuration. Common parameters include:
 
 - `phase=intro|examples|transfer|takeaways`
 - `example=prevalence-classes|difference-from-average|highest-svi-theme`
-- `stress=typical|deuteranomaly|protanomaly|deuteranopia|protanopia|tritanopia|achromatopsia`
+- `stress=typical|deuteranomaly|tritanopia|achromatopsia`
 - `interventions=palette,redundantCue,labels`
 - `challenge=<transfer-challenge-id>`
 - `benchDistance=0.90..1.45`
@@ -140,7 +140,7 @@ specific configuration. Common parameters include:
 For example:
 
 ```text
-http://127.0.0.1:5173/?phase=examples&example=difference-from-average&stress=deuteranopia
+http://127.0.0.1:5173/?phase=examples&example=difference-from-average&stress=deuteranomaly
 ```
 
 URL parameters are intended for development and QA, not as learner-facing
