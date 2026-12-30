@@ -4,7 +4,7 @@
 // Frequency estimates are broad congenital prevalence approximations from
 // NCBI Bookshelf/Webvision and MedlinePlus Genetics. Red-green estimates are
 // sex-specific because inheritance is usually X-linked.
-export const stressTests = [
+const allStressTests = [
   {
     id: "typical",
     label: "Typical color vision",
@@ -92,6 +92,14 @@ export const stressTests = [
     frequency: "Achromatopsia: approx. 1 in 30,000",
   },
 ];
+
+// Stress tests shown in the module, in slider order. The other simulations stay
+// defined above so they can be added back by adding their id here.
+const ACTIVE_STRESS_TEST_IDS = ["typical", "deuteranomaly", "tritanopia", "achromatopsia"];
+
+export const stressTests = ACTIVE_STRESS_TEST_IDS.map((id) =>
+  allStressTests.find((test) => test.id === id),
+);
 
 export const DEFAULT_STRESS_TEST_INDEX = 0;
 export const MAX_STRESS_TEST_INDEX = stressTests.length - 1;
